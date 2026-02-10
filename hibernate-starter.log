@@ -1,0 +1,66 @@
+[2026-01-29 21:02:25,577] INFO [hibernate.HibernateRunner: 36] User object in transient state: User(id=null, username=ivan99@mail.ru, personalInfo=PersonalInfo(firstName=Ivan, lastname=Ivanov, birthDate=Birthday[birthDate=2000-01-01]), role=ADMIN)
+[2026-01-29 21:02:25,625] INFO [org.hibernate.orm.core: 41] HHH000001: Hibernate ORM core version 7.2.1.Final
+[2026-01-29 21:02:25,971] WARN [org.hibernate.orm.connections.pooling: 85] HHH10001002: Using built-in connection pool (not intended for production use)
+[2026-01-29 21:02:26,154] WARN [org.hibernate.orm.deprecation: 152] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-01-29 21:02:26,167] INFO [org.hibernate.orm.connections.pooling: 179] HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/db-hibernate]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.1
+	Default catalog/schema: db-hibernate/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProvider
+	Minimum pool size: 1
+	Maximum pool size: 20
+[2026-01-29 21:02:26,774] INFO [org.hibernate.orm.core: 53] HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-01-29 21:07:53,969] INFO [hibernate.HibernateRunner: 36] User object in transient state: User(username=ivan99@mail.ru, personalInfo=PersonalInfo(firstName=Ivan, lastname=Ivanov, birthDate=Birthday[birthDate=2000-01-01]), role=ADMIN)
+[2026-01-29 21:07:54,016] INFO [org.hibernate.orm.core: 41] HHH000001: Hibernate ORM core version 7.2.1.Final
+[2026-01-29 21:07:54,385] WARN [org.hibernate.orm.connections.pooling: 85] HHH10001002: Using built-in connection pool (not intended for production use)
+[2026-01-29 21:07:54,559] WARN [org.hibernate.orm.deprecation: 152] HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-01-29 21:07:54,573] INFO [org.hibernate.orm.connections.pooling: 179] HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/db-hibernate]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.1
+	Default catalog/schema: db-hibernate/public
+	Autocommit mode: false
+	Isolation level: READ_COMMITTED
+	JDBC fetch size: none
+	Pool: DriverManagerConnectionProvider
+	Minimum pool size: 1
+	Maximum pool size: 20
+[2026-01-29 21:07:55,074] ERROR [hibernate.HibernateRunner: 49] Exeption occurred: 
+java.lang.reflect.InaccessibleObjectException: Unable to make field private final byte java.lang.String.coder accessible: module java.base does not "opens java.lang" to unnamed module @402bba4f
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:354)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:297)
+	at java.base/java.lang.reflect.Field.checkCanSetAccessible(Field.java:178)
+	at java.base/java.lang.reflect.Field.setAccessible(Field.java:172)
+	at org.hibernate.internal.util.ReflectHelper.ensureAccessibility(ReflectHelper.java:414)
+	at org.hibernate.internal.util.ReflectHelper.findField(ReflectHelper.java:407)
+	at org.hibernate.property.access.internal.PropertyAccessFieldImpl.<init>(PropertyAccessFieldImpl.java:32)
+	at org.hibernate.property.access.internal.PropertyAccessStrategyFieldImpl.buildPropertyAccess(PropertyAccessStrategyFieldImpl.java:24)
+	at org.hibernate.metamodel.internal.EmbeddableRepresentationStrategyPojo.buildPropertyAccess(EmbeddableRepresentationStrategyPojo.java:180)
+	at org.hibernate.metamodel.internal.EmbeddableRepresentationStrategyPojo.<init>(EmbeddableRepresentationStrategyPojo.java:73)
+	at org.hibernate.metamodel.internal.ManagedTypeRepresentationResolverStandard.resolveStrategy(ManagedTypeRepresentationResolverStandard.java:76)
+	at org.hibernate.metamodel.mapping.internal.EmbeddableMappingTypeImpl.<init>(EmbeddableMappingTypeImpl.java:178)
+	at org.hibernate.metamodel.mapping.internal.EmbeddableMappingTypeImpl.from(EmbeddableMappingTypeImpl.java:126)
+	at org.hibernate.metamodel.mapping.internal.MappingModelCreationHelper.buildEncapsulatedCompositeIdentifierMapping(MappingModelCreationHelper.java:148)
+	at org.hibernate.persister.entity.AbstractEntityPersister.generateIdentifierMapping(AbstractEntityPersister.java:5122)
+	at org.hibernate.persister.entity.AbstractEntityPersister.lambda$prepareMappingModel$0(AbstractEntityPersister.java:4820)
+	at org.hibernate.metamodel.mapping.internal.MappingModelCreationProcess.processSubPart(MappingModelCreationProcess.java:170)
+	at org.hibernate.persister.entity.AbstractEntityPersister.prepareMappingModel(AbstractEntityPersister.java:4819)
+	at org.hibernate.persister.entity.AbstractEntityPersister.initializeSpecialAttributeMappings(AbstractEntityPersister.java:4682)
+	at org.hibernate.persister.entity.AbstractEntityPersister.prepareMappings(AbstractEntityPersister.java:4663)
+	at org.hibernate.persister.entity.AbstractEntityPersister.prepareMappingModel(AbstractEntityPersister.java:4631)
+	at org.hibernate.metamodel.mapping.internal.MappingModelCreationProcess.execute(MappingModelCreationProcess.java:88)
+	at org.hibernate.metamodel.mapping.internal.MappingModelCreationProcess.process(MappingModelCreationProcess.java:43)
+	at org.hibernate.metamodel.model.domain.internal.MappingMetamodelImpl.finishInitialization(MappingMetamodelImpl.java:167)
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:283)
+	at org.hibernate.internal.SessionFactoryRegistry.instantiateSessionFactory(SessionFactoryRegistry.java:64)
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:437)
+	at org.hibernate.cfg.Configuration.buildSessionFactory(Configuration.java:1115)
+	at org.hibernate.cfg.Configuration.buildSessionFactory(Configuration.java:1134)
+	at hibernate.util.HibernateUtil.buildSessionFactory(HibernateUtil.java:13)
+	at hibernate.HibernateRunner.main(HibernateRunner.java:39)

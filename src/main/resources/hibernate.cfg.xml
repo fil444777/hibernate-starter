@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <property name="connection.url">jdbc:postgresql://localhost:5432/db-hibernate</property>
+        <property name="connection.driver_class">org.postgresql.Driver</property>
+        <property name="connection.username">postgres</property>
+        <property name="connection.password">aezakmi</property>
+        <property name="show_sql">true</property>
+        <property name="format_sql">true</property>
+        <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+        <mapping class="hibernate.entity.User"/>
+        <mapping class="hibernate.entity.Company"/>
+        <mapping class="hibernate.entity.Profile"/>
+        <mapping class="hibernate.entity.Chat"/>
+        <mapping class="hibernate.entity.UserChat"/>
+        <mapping class="hibernate.entity.Course"/>
+        <mapping class="hibernate.entity.Student"/>
+        <mapping class="hibernate.entity.StudentProfile"/>
+        <mapping class="hibernate.entity.Trainer"/>
+        <!-- DB schema will be updated if needed -->
+        <!-- <property name="hibernate.hbm2ddl.auto">update</property> -->
+    </session-factory>
+</hibernate-configuration>
